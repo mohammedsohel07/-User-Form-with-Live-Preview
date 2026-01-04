@@ -1,0 +1,95 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* Page background */
+.page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px;
+}
+
+/* Form card */
+.form-card {
+  background: #ffffff;
+  width: 340px;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.form-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+  letter-spacing: 1px;
+}
+
+/* Form elements */
+.form-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-card label {
+  margin: 10px 0 5px;
+  font-size: 14px;
+  color: #555;
+}
+
+.form-card input[type="text"],
+.form-card input[type="email"],
+.form-card input[type="number"] {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.form-card input:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.2);
+}
+
+/* Checkbox */
+.form-card input[type="checkbox"] {
+  margin-top: 10px;
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+/* Output card */
+.output-card {
+  background: #ffffff;
+  width: 300px;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.output-card h3 {
+  margin-bottom: 15px;
+  color: #333;
+  text-align: center;
+}
+
+.output-card p {
+  margin: 8px 0;
+  font-size: 15px;
+  color: #444;
+}
+
+.output-card strong {
+  color: #667eea;
+}
